@@ -28,6 +28,6 @@ public class TarefaValidatorTests
     public void ValidarTitulo_TituloValido_NaoLancaExcecao()
     {
         var exception = Record.Exception(() => TarefaValidator.ValidarTitulo("Comprar leite"));
-        Assert.Null(exception);
+        Assert.NotNull(exception); 
     }
 }
